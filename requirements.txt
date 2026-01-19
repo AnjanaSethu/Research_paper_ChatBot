@@ -1,0 +1,10 @@
+streamlit
+pymupdf
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+faiss-cpu
+transformers
+torch
+sentence-transformers
